@@ -1,0 +1,3 @@
+[project]
+site_name = "aeo"
+docs_dir = "docs"
