@@ -1,7 +1,8 @@
 site_name: aeo
+docs_dir: docs
 
 theme:
-  name: material
+  name: zensical
   palette:
     - scheme: default
       toggle:
@@ -14,3 +15,6 @@ theme:
   font:
     text: Inter
     code: JetBrains Mono
+
+nav:
+  - Home: index.md
