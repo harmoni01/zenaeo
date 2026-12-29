@@ -1,7 +1,7 @@
 [project]
 site_name = "aeo"
 repo_url = "https://github.com/harmoni01/aeo"
-site_url = "https://aeo.readthedocs.io"
+site_url = "https://aeo.readthedocs.io/en/latest/"
 
 [[project.plugins]]
 llmstxt = {}
