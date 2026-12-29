@@ -1,1 +1,3 @@
-# index what 
+# Getting Started
+
+## where am i
