@@ -1,5 +1,6 @@
 [project]
 site_name = "aeo"
+repo_url = "https://github.com/harmoni01/aeo"
 
 [[project.theme.palette]]
 scheme = "default"
