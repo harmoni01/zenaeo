@@ -11,3 +11,6 @@ toggle.name = "Dark mode"
 scheme = "slate"
 toggle.icon = "lucide/moon"
 toggle.name = "Light mode"
+
+[project.theme.icon]
+repo = "fontawesome/brands/github"
