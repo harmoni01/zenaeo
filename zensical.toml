@@ -2,6 +2,9 @@
 site_name = "aeo"
 repo_url = "https://github.com/harmoni01/aeo"
 
+[[project.plugins]]
+llmstxt = {}
+
 [[project.theme.palette]]
 scheme = "default"
 toggle.icon = "lucide/sun"
