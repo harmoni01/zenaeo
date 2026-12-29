@@ -2,6 +2,13 @@
 site_name = "aeo"
 repo_url = "https://github.com/harmoni01/aeo"
 site_url = "https://aeo.readthedocs.io/en/latest/"
+site_description = ""
+
+[project.markdown_extensions.admonition]
+[project.markdown_extensions.tables]
+[project.markdown_extensions.def_list]
+[project.markdown_extensions.toc]
+permalink = true
 
 [[project.plugins]]
 llmstxt = {}
