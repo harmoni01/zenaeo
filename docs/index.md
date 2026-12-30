@@ -1,3 +1,3 @@
-# ZenAEO
+# Zen AEO
 
 ## content
