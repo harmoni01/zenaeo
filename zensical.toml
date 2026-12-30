@@ -1,6 +1,6 @@
 [project]
-site_name = "aeo"
-site_url = "https://aeo.readthedocs.io/en/latest/"
+site_name = "HK Issue Tank 香港議題庫"
+site_url = ""
 site_description = ""
 
 [project.markdown_extensions.admonition]
