@@ -1,6 +1,6 @@
 [project]
-site_name = "HK Issue Tank 香港議題庫"
-site_url = "https://hkit.readthedocs.io/en/latest/"
+site_name = "ZenAEO"
+site_url = "https://zenaeo.readthedocs.io/en/latest/"
 site_description = ""
 
 [project.markdown_extensions.admonition]
