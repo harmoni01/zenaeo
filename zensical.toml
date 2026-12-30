@@ -1,6 +1,5 @@
 [project]
 site_name = "aeo"
-repo_url = "https://github.com/harmoni01/aeo"
 site_url = "https://aeo.readthedocs.io/en/latest/"
 site_description = ""
 
@@ -22,6 +21,3 @@ toggle.name = "Dark mode"
 scheme = "slate"
 toggle.icon = "lucide/moon"
 toggle.name = "Light mode"
-
-[project.theme.icon]
-repo = "fontawesome/brands/github"
